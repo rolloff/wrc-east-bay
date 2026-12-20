@@ -155,13 +155,11 @@ div.footnotes { font-size: 80%; }
 h1.not-found-title { margin: 30px 0; font-size: 4em; line-height: 1; letter-spacing: -1px; }
 
 
-.site-footer .social-links svg,
-.site-footer .social-links img,
-.site-footer .social-link svg,
-.site-footer .social-link img {
-    width: 16px !important;
-    height: 16px !important;
-    max-width: 16px;
-    display: inline-block;
-    vertical-align: middle;
+/* Footer social icons */
+.site-footer__icon {
+  width: 16px;
+  height: 16px;
+  max-width: 16px;
+  vertical-align: middle;
+  display: inline-block;
 }
