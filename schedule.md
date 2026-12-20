@@ -31,4 +31,4 @@ While our Instagram and Slack are the best places to find the most up to date sc
 
 # Monthly Runs
 
-Each month brings some variety: stroller run, trail runs, afternoon running, newcomer nights and joining up with running groups around our vibrant East Bay community!
+Each month brings some variety: stroller run, trail runs, afternoon running, newcomer nights and joining up with running groups around our broader East Bay community!

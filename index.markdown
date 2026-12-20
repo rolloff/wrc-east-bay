@@ -8,7 +8,7 @@ profile_picture:
   alt: group of women in running gear circled up
 ---
 
-[Click here to join the 2026 team](https://docs.google.com/forms/d/e/1FAIpQLSdXQ64-8PVXIVZ13ADIcQx1Pq8aYjIC3u2L3Q0Z4rt_Im0B4A/viewform) We onboard new members officially to our mailing list and slack space three times a year: at the start of the year January and February, mid-year in April and May, and at the start of fall in September. New teammates are welcome and encouraged to join us in-person anytime.
+[Click here to join the 2027 team](https://docs.google.com/forms/d/e/1FAIpQLScKeWmgVziHj81PmbbL7cgK4zOF_5aeRUGzyZlnV_bBrYZ7Fw/viewform?usp=dialog) We onboard new members officially to our mailing list and slack space three times a year: at the start of the year January and February, mid-year in May and June, and at the start of fall in September. New teammates are welcome and encouraged to join us in-person anytime.
 
 [Join us on Strava](https://www.strava.com/clubs/wrc-east-bay)
 
