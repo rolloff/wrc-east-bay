@@ -1,0 +1,25 @@
+# Settings used across the whole site.
+# Keep the quotes around each value.
+
+title: "Women's Run Club East Bay"
+description: "A come-as-you-are women's run club rooted in the East Bay."
+
+# Update these three each year. In home.md and faq.md:
+#   {{joinYear}}        shows the year
+#   {{joinShortLink}}   shows the short link
+#   (join-form)         as a link's address goes to joinForm
+joinYear: "2027"
+joinShortLink: "https://tinyurl.com/wrc-2027"
+joinForm: "https://docs.google.com/forms/d/e/1FAIpQLScKeWmgVziHj81PmbbL7cgK4zOF_5aeRUGzyZlnV_bBrYZ7Fw/viewform?usp=dialog"
+
+instagram: "https://instagram.com/wrceastbay"
+strava: "https://www.strava.com/clubs/wrc-east-bay"
+
+# Links at the top of every page
+nav:
+  - name: "Home"
+    link: "/"
+  - name: "FAQ"
+    link: "/faq"
+  - name: "Schedule"
+    link: "/schedule"

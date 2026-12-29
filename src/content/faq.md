@@ -1,6 +1,6 @@
 # FAQ
 ## I have a friend who wants to join. How can I get them added to Slack? 
-Send them this form: [https://tinyurl.com/wrc-2027](https://docs.google.com/forms/d/e/1FAIpQLScKeWmgVziHj81PmbbL7cgK4zOF_5aeRUGzyZlnV_bBrYZ7Fw/viewform?usp=dialog). We onboard new team members during three windows each year (January and February), mid-year (May and June), and Fall (September). 
+Send them this form: [{{joinShortLink}}](join-form). We onboard new team members during three windows each year (January and February), mid-year (May and June), and Fall (September). 
 
 ## When you say a run is "no-drop" what do you mean by that? 
 For some of our affinity runs, like the stroller run, no drop means we usually all run together. We also advertise our Friday morning run as "no drop". At this run we all introduce ourselves before starting out. Teammates share expected pace to make it easy to buddy up. Once we start running we don't all stay together and have runners setting out at a variety of paces. For our Friday run we also have a dedicated 12:30+ pace group with a weekly leader. This is our way of making sure no one is "dropped" or left behind while also having folks set out at a variety of paces.

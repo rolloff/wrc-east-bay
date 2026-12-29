@@ -5,3 +5,7 @@ _site
 vendor
 .ruby-version
 .vscode
+node_modules
+dist
+.astro
+.DS_Store

@@ -1,0 +1,31 @@
+# The Schedule page.
+# Keep the quotes around each value. To add a run, copy a whole block and edit it.
+# Every run needs a name, location and time. pace, distance and note are optional.
+
+intro: "While our Instagram and Slack are the best places to find the most up to date scheduling info, below is a typical week. We’ve included typical paces so you know what to expect. We do our best to welcome newcomers at each and every run, and to support teammates at many places in their running journey. If we don’t have a run that fits your pace or schedule yet, hopefully we will in the future - hey maybe you can lead it!"
+
+weeklyRuns:
+  - name: "Tuesday Hills"
+    location: "Timeless on Piedmont"
+    time: "6:25AM for intros, 6:30 start"
+    pace: "typically ~9:30 min/mile, slower on the uphill!"
+    distance: "4.5 miles"
+
+  - name: "Workout Wednesday"
+    location: "Witter Field"
+    time: "Folks arrive between 6 and 6:15 to start warming up"
+    note: "Pace and Distance vary. Bring your own workout or join a friend!"
+
+  - name: "Thursday Alameda"
+    location: "Signal Coffee (2318 Central Ave)"
+    time: "6:30AM"
+    pace: "typically between 9:00-10:30 min/mile"
+    distance: "4 miles"
+
+  - name: "Friday Community Run"
+    location: "Rotating location"
+    time: "6:30AM"
+    pace: "This is a great run for all paces from our fast flyers to our party pacers. At this run we have dedicated pace groups for 10:30 min/mile and 12:30+ min/mile."
+    distance: "3 and 4 mile routes"
+
+monthlyRuns: "Each month brings some variety: stroller run, trail runs, afternoon running, newcomer nights and joining up with running groups around our broader East Bay community!"
