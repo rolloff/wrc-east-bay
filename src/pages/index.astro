@@ -1,0 +1,22 @@
+---
+import { Image } from 'astro:assets';
+import photo from '../assets/profile-pic.jpg';
+import Layout from '../layouts/Layout.astro';
+import { getPageHtml } from '../lib/content';
+
+const html = await getPageHtml('home');
+---
+
+<Layout>
+  <Image
+    class="home-photo"
+    src={photo}
+    alt="group of women in running gear circled up"
+    width={1400}
+    widths={[400, 800, 1400]}
+    sizes="(max-width: 700px) 100vw, 640px"
+    loading="eager"
+    fetchpriority="high"
+  />
+  <Fragment set:html={html} />
+</Layout>

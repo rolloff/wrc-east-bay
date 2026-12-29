@@ -1,0 +1,74 @@
+---
+import { Image, getImage } from 'astro:assets';
+import logo from '../assets/title.png';
+import photo from '../assets/profile-pic.jpg';
+import instagramIcon from '../assets/instagram.png';
+import stravaIcon from '../assets/strava.png';
+import { getSite } from '../lib/content';
+import '../styles/main.css';
+
+interface Props {
+  title?: string;
+  noindex?: boolean;
+}
+
+const { title, noindex = false } = Astro.props;
+const site = await getSite();
+const pageTitle = title ? `${site.title} | ${title}` : site.title;
+const path = Astro.url.pathname.replace(/(index)?\.html$/, '');
+const url = new URL(path, Astro.site).href;
+const preview = await getImage({ src: photo, width: 1200, format: 'jpg' });
+const previewUrl = new URL(preview.src, Astro.site).href;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={site.description} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={url} />}
+    <link rel="icon" href="/favicon.ico" />
+
+    <meta property="og:site_name" content={site.title} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={url} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={site.description} />
+    <meta property="og:image" content={previewUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrapper">
+        <a class="site-logo" href="/">
+          <Image src={logo} alt={site.title} width={360} loading="eager" />
+        </a>
+        <nav class="site-nav" aria-label="Main">
+          {site.nav.map(({ name, link }) => (
+            <a href={link} aria-current={link === path ? 'page' : undefined}>{name}</a>
+          ))}
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrapper">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrapper">
+        <div>
+          <h2>CONTACT</h2>
+          <a href={site.instagram}><Image src={instagramIcon} alt="" width={32} />Send us an Instagram DM!</a>
+        </div>
+        <div>
+          <h2>FOLLOW</h2>
+          <a href={site.instagram}><Image src={instagramIcon} alt="" width={32} />Instagram</a>
+          <a href={site.strava}><Image src={stravaIcon} alt="" width={32} />Strava</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

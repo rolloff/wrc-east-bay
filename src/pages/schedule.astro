@@ -1,0 +1,27 @@
+---
+import { getEntry } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+
+const entry = await getEntry('schedule', 'schedule');
+if (!entry) throw new Error('src/content/schedule.yml is missing');
+const { intro, weeklyRuns, monthlyRuns } = entry.data;
+---
+
+<Layout title="Weekly Runs">
+  <h1>Weekly Runs</h1>
+  <p>{intro}</p>
+
+  {weeklyRuns.map((run) => (
+    <h3>{run.name}</h3>
+    <ul>
+      <li>Meeting location: {run.location}</li>
+      <li>Time: {run.time}</li>
+      {run.pace && <li>Pace: {run.pace}</li>}
+      {run.distance && <li>Distance: {run.distance}</li>}
+      {run.note && <li>{run.note}</li>}
+    </ul>
+  ))}
+
+  <h1>Monthly Runs</h1>
+  <p>{monthlyRuns}</p>
+</Layout>
